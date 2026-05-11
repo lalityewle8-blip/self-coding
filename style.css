@@ -1,0 +1,126 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#5a0f15;
+}
+
+.hero{
+  width:100%;
+  min-height:100vh;
+  background:linear-gradient(to right,#5a0f15,#7b1b1b);
+  padding:20px 70px;
+}
+
+/* Navbar */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  
+}
+
+.logo{
+  color:#fff;
+  font-size:32px;
+  font-weight:700;
+}
+
+.nav-links{
+  display:flex;
+  gap:45px;
+  list-style:none;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  font-weight:600;
+  font-size:18px;
+}
+
+/* Hero Section */
+
+.hero-content{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:80px;
+}
+
+/* Left Side */
+
+.left{
+  width:50%;
+}
+
+.left h3{
+  font-family:'Pacifico', cursive;
+  color:#ffb347;
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.left h1{
+  color:#fff;
+  font-size:65px;
+  line-height:85px;
+  margin-bottom:25px;
+  font-weight:700;
+}
+
+.left p{
+  color:#f1f1f1;
+  font-size:22px;
+  line-height:38px;
+  margin-bottom:40px;
+}
+
+/* Buttons */
+
+.buttons{
+  display:flex;
+  gap:25px;
+}
+
+.order-btn{
+  padding:16px 38px;
+  border:none;
+  border-radius:40px;
+  background:#f4b53f;
+  color:#5a0f15;
+  font-size:20px;
+  font-weight:600;
+  
+}
+
+.contact-btn{
+  padding:16px 38px;
+  border:3px solid #fff;
+  border-radius:40px;
+  background:transparent;
+  color:#fff;
+  font-size:20px;
+  font-weight:600;
+  
+}
+
+/* Right Side */
+
+.right{
+  width:45%;
+
+  text-align: right;
+}
+  
+
+
+.right img{
+  width:100%;
+  max-width:650px;
+}
